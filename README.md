@@ -65,8 +65,9 @@ mongosh --version
 - MongoDB
 
 ### Project Structure
-- index.html - Experiment details and installation guide.
-- README.md - Project documentation.
+- index.html - Main webpage
+- style.css - Website styling
+- README.md - Project documentation
 
 ### Result
 Studied the features, uses and installation
