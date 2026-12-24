@@ -1,0 +1,104 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #17365d, #2874a6);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    color: white;
+}
+
+/* Main content */
+main {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Content sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border-left: 5px solid #2874a6;
+}
+
+/* Headings */
+h2 {
+    color: #17365d;
+}
+
+h3 {
+    color: #2874a6;
+}
+
+/* Lists */
+li {
+    padding: 4px;
+}
+
+/* Installation commands */
+pre {
+    background-color: #1e293b;
+    color: #a5f3fc;
+    padding: 18px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+/* Links */
+a {
+    color: #0878c9;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    main {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 16px;
+    }
+}
